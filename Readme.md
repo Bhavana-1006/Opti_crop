@@ -14,10 +14,9 @@ This repo is organized by SDLC phase:
 | `4.Project Planning Phase` | Sprint/project planning documents |
 | `5.Project Development Phase` | Code layout & reusability notes, coding & solution docs, feature list |
 | `6. Project Testing` | Performance testing report |
+|`7.Project_Documentation/crop` | ✅ **The actual application code** — notebooks, trained model, Flask app, and templates
 | `8.Project Demonstration` | Demo planning, feature walkthrough, team involvement, scalability & future plans |
-| `Project_Documentation/crop` | ✅ **The actual application code** — notebooks, trained model, Flask app, and templates |
-
-👉 To try the app itself, go to [`Project_Documentation/crop`](./Project_Documentation/crop).
+👉 To try the app itself, go to [`7.Project_Documentation/crop`](./7.Project_Documentation/crop).
 
 ## 🌟 Key Features
 - **Data-driven recommendations** — predicts the best crop from soil and environmental parameters
